@@ -141,9 +141,13 @@
     const title = document.getElementById('rx-area-title');
     const message = document.getElementById('rx-coverage-message');
     const next = result.querySelector('a');
+    const markCounties = names => document.querySelectorAll('[data-county],[data-county-card]').forEach(el => {
+      el.classList.toggle('is-match', !!names && names.includes(el.dataset.county || el.dataset.countyCard));
+    });
     const check = () => {
       if (!input.reportValidity()) return;
       const zip = input.value.trim(); const counties = data.covered[zip]; result.hidden = false;
+      markCounties(counties);
       result.style.background = '#edf7f3'; result.style.borderColor = '#d0e7dd';
       next.href = 'quote.html?deliveryZip=' + encodeURIComponent(zip);
       if (counties && data.shared[zip]) {
@@ -168,4 +172,14 @@
     coverageForm.querySelector('.zip-preview').addEventListener('click', check);
     input.addEventListener('keydown', event => { if (event.key === 'Enter') { event.preventDefault(); check(); } });
   }
+  // Coverage map: highlight a county on the map and its card together.
+  document.querySelectorAll('[data-county],[data-county-card]').forEach(el => {
+    const name = el.dataset.county || el.dataset.countyCard;
+    const set = on => document.querySelectorAll('[data-county="' + name + '"],[data-county-card="' + name + '"]')
+      .forEach(match => match.classList.toggle('is-hover', on));
+    el.addEventListener('mouseenter', () => set(true));
+    el.addEventListener('mouseleave', () => set(false));
+    el.addEventListener('focus', () => set(true));
+    el.addEventListener('blur', () => set(false));
+  });
 })();

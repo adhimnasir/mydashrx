@@ -414,14 +414,26 @@ textarea{ min-height:120px; resize:vertical; }
 @media(max-width:700px){#rx-full .footer-areas span{flex-basis:100%}}
 #rx-full .full-footer-links a{display:inline-flex;align-items:center}
 @media(max-width:700px){#rx-full .full-footer-links{row-gap:2px}}
-/* 2026-11 wide screens: keep every section within the hero's width */
+/* 2026-11 wide screens: fluid layout. Every section spans the window with the same
+   28px side margins, and from 1600px up the whole page scales up in small steps. */
 @media (min-width:1260px){
-#rx-full .full-nav,#rx-full .full-portal-row,#rx-full .full-footer{padding-left:calc((100% - 1164px) / 2);padding-right:calc((100% - 1164px) / 2)}
-#rx-full .pharmacy-trust{max-width:1164px;margin-left:auto;margin-right:auto}
-#rx-full .cta-band{max-width:1144px;margin-left:auto;margin-right:auto}
-#rx-full #rx-ideas .content{max-width:1240px;margin-left:auto;margin-right:auto}
-#rx-full .home-about{padding-left:0;padding-right:0}
+#rx-full .hero,#rx-full .section,#rx-full .pagehead,#rx-full .home-about{max-width:none;padding-left:28px;padding-right:28px}
+#rx-full .pharmacy-trust,#rx-full .cta-band,#rx-full .journey{margin-left:28px;margin-right:28px}
+#rx-full .full-nav,#rx-full .full-portal-row,#rx-full .full-footer,#rx-full #rx-ideas .content{padding-left:28px;padding-right:28px}
 }
+@media (min-width:1600px){#rx-full{zoom:1.05}}
+@media (min-width:1800px){#rx-full{zoom:1.12}}
+@media (min-width:2000px){#rx-full{zoom:1.19}}
+@media (min-width:2200px){#rx-full{zoom:1.26}}
+@media (min-width:2400px){#rx-full{zoom:1.33}}
+@media (min-width:2600px){#rx-full{zoom:1.4}}
+@media (min-width:2800px){#rx-full{zoom:1.47}}
+@media (min-width:3000px){#rx-full{zoom:1.54}}
+@media (min-width:3200px){#rx-full{zoom:1.61}}
+@media (min-width:3440px){#rx-full{zoom:1.69}}
+@media (min-width:3840px){#rx-full{zoom:1.83}}
+@media (min-width:4400px){#rx-full{zoom:2}}
+@media (min-width:5120px){#rx-full{zoom:2.28}}
 /* Services menu with service areas */
 #rx-full .nav-group{position:relative;display:inline-flex}
 #rx-full .nav-sub-label{font-size:11px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:#5f8389;padding:10px 12px 4px}
@@ -444,3 +456,34 @@ textarea{ min-height:120px; resize:vertical; }
 #rx-full a.area-card{display:block;padding:20px;background:#f2f9f6;border:1px solid #e1eeea;border-radius:16px;text-decoration:none;color:inherit;transition:border-color .15s,background .15s}
 #rx-full a.area-card:hover{background:#fff;border-color:#9fcfc9}
 #rx-full a.area-card h3{margin:0;color:#124d57}
+/* Coverage map and service areas (Coverage page) */
+#rx-ideas .coverage-map{margin-top:30px;padding:28px;background:#fff;border:1px solid #e1eceb;border-radius:24px}
+#rx-ideas .coverage-map-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px;align-items:center}
+#rx-ideas .coverage-map-figure{margin:0}
+#rx-ideas .coverage-svg{display:block;width:100%;height:auto;border-radius:18px;background:#eef3f1}
+.coverage-svg .map-bg{fill:#eef3f1}
+.coverage-svg .map-land{fill:#eef3f1;stroke:#cfdcd9;stroke-width:1}
+.coverage-svg .map-county path{fill:#9fd3c7;stroke:#fff;stroke-width:2.5;transition:fill .15s}
+.coverage-svg .map-county:hover path,.coverage-svg .map-county.is-hover path{fill:#6cc0b8}
+.coverage-svg .map-county.is-match path{fill:#1a8ea0}
+.coverage-svg .map-county:focus{outline:none}
+.coverage-svg .map-county:focus-visible path{stroke:#124d57;stroke-width:4}
+.coverage-svg .map-county-label{font-size:15px;font-weight:800;letter-spacing:2px;fill:#124d57;opacity:.8;pointer-events:none}
+.coverage-svg .map-city{pointer-events:none}
+.coverage-svg .map-city circle{fill:#124d57}
+.coverage-svg .map-city text{font-size:13px;font-weight:600;fill:#124d57;paint-order:stroke;stroke:#ffffffcc;stroke-width:3px}
+.coverage-svg .map-hq{pointer-events:none}
+.coverage-svg .map-hq circle{fill:#124d5733}
+.coverage-svg .map-hq .map-hq-dot{fill:#124d57}
+.coverage-svg .map-hq text{font-size:14px;font-weight:800;fill:#124d57;paint-order:stroke;stroke:#fff;stroke-width:4px}
+.coverage-svg .map-water-label{font-size:13px;font-style:italic;fill:#4f8fa0}
+.coverage-svg .map-land-label{font-size:11px;letter-spacing:1.5px;fill:#8aa3a6}
+#rx-ideas .map-legend-row{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:12px;font-size:13px;color:#50767d}
+#rx-ideas .lg{display:inline-block;width:14px;height:14px;border-radius:4px;margin-right:6px;vertical-align:-2px;background:#9fd3c7}
+#rx-ideas .lg-city{width:8px;height:8px;border-radius:50%;background:#124d57;vertical-align:0}
+#rx-ideas .lg-hq{border-radius:50%;background:radial-gradient(circle,#124d57 0 3px,#124d5733 3.5px)}
+#rx-ideas .coverage-areas .area-card{margin-top:12px}
+#rx-ideas .area-card p{margin:6px 0 0;font-size:14px}
+#rx-full #rx-ideas a.area-card.is-hover,#rx-full #rx-ideas a.area-card.is-match{background:#fff;border-color:#1a8ea0}
+@media(max-width:980px){#rx-ideas .coverage-map-grid{grid-template-columns:1fr;gap:20px}}
+@media(max-width:700px){#rx-ideas .coverage-map{padding:16px;border-radius:18px}.coverage-svg .map-city text{display:none}.coverage-svg .map-county-label{font-size:28px}.coverage-svg .map-hq text{font-size:26px}.coverage-svg .map-water-label,.coverage-svg .map-land-label{font-size:22px}}
