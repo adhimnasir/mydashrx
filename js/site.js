@@ -182,4 +182,7 @@
     el.addEventListener('focus', () => set(true));
     el.addEventListener('blur', () => set(false));
   });
+  // How it works video: respect reduced-motion settings.
+  const hiwVideo = document.querySelector('.hiw-video video');
+  if (hiwVideo && matchMedia('(prefers-reduced-motion: reduce)').matches) { hiwVideo.removeAttribute('autoplay'); hiwVideo.pause(); }
 })();
