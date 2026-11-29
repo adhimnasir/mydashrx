@@ -414,3 +414,33 @@ textarea{ min-height:120px; resize:vertical; }
 @media(max-width:700px){#rx-full .footer-areas span{flex-basis:100%}}
 #rx-full .full-footer-links a{display:inline-flex;align-items:center}
 @media(max-width:700px){#rx-full .full-footer-links{row-gap:2px}}
+/* 2026-11 wide screens: keep every section within the hero's width */
+@media (min-width:1260px){
+#rx-full .full-nav,#rx-full .full-portal-row,#rx-full .full-footer{padding-left:calc((100% - 1164px) / 2);padding-right:calc((100% - 1164px) / 2)}
+#rx-full .pharmacy-trust{max-width:1164px;margin-left:auto;margin-right:auto}
+#rx-full .cta-band{max-width:1144px;margin-left:auto;margin-right:auto}
+#rx-full #rx-ideas .content{max-width:1240px;margin-left:auto;margin-right:auto}
+#rx-full .home-about{padding-left:0;padding-right:0}
+}
+/* Services menu with service areas */
+#rx-full .nav-group{position:relative;display:inline-flex}
+#rx-full .nav-sub-label{font-size:11px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:#5f8389;padding:10px 12px 4px}
+@media (min-width:1151px){
+#rx-full .nav-parent::after{content:"";width:6px;height:6px;margin-left:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);opacity:.7}
+#rx-full .nav-sub{display:none;position:absolute;top:100%;left:-8px;z-index:60;min-width:230px;margin-top:6px;padding:8px;background:#fff;border:1px solid #dfede8;border-radius:14px;box-shadow:0 16px 36px #124d5722;flex-direction:column;gap:2px}
+#rx-full .nav-group::after{content:"";position:absolute;left:0;right:0;top:100%;height:12px}
+#rx-full .nav-group:hover .nav-sub,#rx-full .nav-group:focus-within .nav-sub{display:flex}
+#rx-full .nav-sub a{width:100%;min-height:42px;font-size:14px}
+#rx-full .nav-sub .nav-sub-patients{border-top:1px solid #e3efec;margin-top:4px}
+}
+@media (max-width:1150px){
+#rx-full .nav-group,#rx-full .nav-sub{display:contents}
+#rx-full .full-links .nav-sub-all{display:none}
+#rx-full .nav-sub>*{order:10}
+#rx-full .nav-sub-label{grid-column:1/-1;padding:12px 12px 0}
+#rx-full .full-links .full-quote{order:20}
+}
+#rx-full .area-cards{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+#rx-full a.area-card{display:block;padding:20px;background:#f2f9f6;border:1px solid #e1eeea;border-radius:16px;text-decoration:none;color:inherit;transition:border-color .15s,background .15s}
+#rx-full a.area-card:hover{background:#fff;border-color:#9fcfc9}
+#rx-full a.area-card h3{margin:0;color:#124d57}
