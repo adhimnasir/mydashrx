@@ -389,3 +389,28 @@ textarea{ min-height:120px; resize:vertical; }
 #rx-full .mobile-menu-button,#rx-full .mobile-header-quote{padding:11px 12px;font-size:14px;min-width:0}
 }
 @media(max-width:360px){#rx-full .full-logo{width:152px;height:76px}#rx-full .mobile-header-quote{display:none}}
+
+/* 2026-11 site review fixes */
+/* Footer: dark teal so text meets WCAG AA contrast (was dark text on a teal-to-mint gradient, ~2.4:1). */
+#rx-full .full-footer{background:linear-gradient(120deg,#0f4650,#17707d);color:#fff;font-size:13px}
+#rx-full .full-footer a,#rx-full .full-footer-links a{color:#fff;font-size:13px}
+#rx-full .full-footer small{font-size:12px}
+/* Plain text links inside page content match the brand instead of default browser blue. */
+#rx-full main a:not([class]){color:#124d57;text-decoration:underline;text-underline-offset:2px}
+/* Quote page phone link now shows the number next to the icon. */
+#rx-ideas .phone{font-weight:650;font-size:14px}
+/* 2026-11 local search pages */
+#rx-full .full-footer address{font-style:normal;margin:8px 0;line-height:1.6}
+#rx-full .footer-areas{margin-bottom:10px}
+#rx-full .footer-areas span{font-weight:650}
+.trust-counties a.county-chip{font-size:11px;padding:8px 10px;background:#ffffff90;border-radius:8px;color:#285b64;text-decoration:none}
+.trust-counties a.county-chip:hover{background:#fff;color:#124d57}
+.area-list{list-style:none;padding:0;margin:18px 0 0;columns:3 190px;column-gap:24px}
+.area-list li{padding:6px 0;font-size:15px;color:#124d57;break-inside:avoid}
+.zip-list{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.zip-list li{font-size:13px;padding:7px 10px;background:#f2f9f6;border:1px solid #d5e6df;border-radius:8px;color:#124d57;font-variant-numeric:tabular-nums}
+.home-about{max-width:1164px;margin:22px auto 10px;padding-top:0}
+.home-about .sub+.sub{margin-top:14px}
+@media(max-width:700px){#rx-full .footer-areas span{flex-basis:100%}}
+#rx-full .full-footer-links a{display:inline-flex;align-items:center}
+@media(max-width:700px){#rx-full .full-footer-links{row-gap:2px}}
