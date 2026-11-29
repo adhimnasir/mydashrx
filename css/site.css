@@ -514,3 +514,39 @@ textarea{ min-height:120px; resize:vertical; }
 .scale-grid{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
 .scale-grid article{background:#fff}
 @media(max-width:700px){.scale-section{padding:22px}.hiw-video video{border-radius:16px}.hiw-steps{grid-template-columns:1fr}}
+/* 2026-11 phone layout polish */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.hero-wrap:after{z-index:0}
+.hero-grid{position:relative;z-index:1}
+#rx-full .journey .tstep{font-size:12px;padding:12px 2px}
+@media (max-width:700px){
+#rx-full{border:0;border-radius:0}
+#rx-full .full-portal-row{display:none}
+#rx-full .mobile-actions{gap:8px;padding:8px 12px;border-bottom:1px solid #dbeceb}
+#rx-full .mobile-actions a{display:flex;align-items:center;justify-content:center;min-height:42px;padding:10px 8px;font-size:13px;font-weight:650}
+#rx-full .mobile-actions .mobile-portal{background:#edf7f3;border-color:#cfe3dc}
+.hero{padding:12px 12px 0;margin-top:0}
+.hero-grid{padding:24px 20px;gap:18px}
+.hero-side .mapcard{display:none}
+.section{padding:20px 12px 0}
+#rx-full .section .panel{padding:22px 16px}
+.benefit-grid{gap:12px;margin:20px 0}
+.benefit-grid article{padding:16px}
+.scale-section{padding:18px 14px;margin:28px 0 6px}
+.scale-section .site-action{width:100%;justify-content:center;text-align:center}
+#rx-full .cta-band{margin:24px 12px;padding:22px 18px}
+.pharmacy-trust{margin:20px 12px 0;padding:22px 18px}
+.home-about{padding-left:12px;padding-right:12px}
+#rx-full .journey{margin:24px 0 0;padding:18px 14px}
+#rx-full .journey .tstep{font-size:11px;padding:10px 1px}
+#rx-full #rx-ideas .content{padding:16px 12px}
+#rx-full #rx-ideas .coverage-hero{padding:22px 16px}
+#rx-full #rx-ideas .glass{padding:10px}
+#rx-full #rx-ideas .coverage-map{padding:14px}
+.hero-cta .btn.ghost{display:none}
+#rx-full .contact-grid .eyebrow{font-size:11px}
+#rx-full .contact-grid article a:not(.site-action){display:inline-flex;align-items:center;min-height:40px}
+#rx-full #rx-ideas .coverage-hero a{display:inline-flex;align-items:center;min-height:40px}
+#rx-full .trust-counties a.county-chip{padding:11px 12px;font-size:12px}
+#rx-full #rx-ideas .phone{min-height:44px}
+}
