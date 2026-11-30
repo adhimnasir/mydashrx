@@ -550,3 +550,11 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 #rx-full .trust-counties a.county-chip{padding:11px 12px;font-size:12px}
 #rx-full #rx-ideas .phone{min-height:44px}
 }
+/* 2026-11 phone/tablet menu: one tab per line, no boxes, no service areas */
+@media (max-width:1150px){
+#rx-full .full-links.is-open{display:flex;flex-direction:column;align-items:stretch;gap:0;padding:6px 0 12px}
+#rx-full .nav-sub{display:none}
+#rx-full .full-links a,#rx-full .full-links a:hover{width:100%;min-height:52px;padding:14px 6px;border:0;border-bottom:1px solid #e3efec;border-radius:0;background:transparent;font-size:16px;font-weight:650;color:#124d57}
+#rx-full .full-links a[aria-current=page]{background:transparent;color:#1a8ea0;box-shadow:inset 3px 0 0 #1a8ea0;padding-left:14px}
+#rx-full .full-links .full-quote,#rx-full .full-links .full-quote:hover{order:20;margin-top:14px;border:0;border-radius:12px;background:#124d57;color:#fff;justify-content:center;box-shadow:none;padding:14px}
+}
