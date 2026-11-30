@@ -558,3 +558,20 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 #rx-full .full-links a[aria-current=page]{background:transparent;color:#1a8ea0;box-shadow:inset 3px 0 0 #1a8ea0;padding-left:14px}
 #rx-full .full-links .full-quote,#rx-full .full-links .full-quote:hover{order:20;margin-top:14px;border:0;border-radius:12px;background:#124d57;color:#fff;justify-content:center;box-shadow:none;padding:14px}
 }
+/* Coverage map v2: headquarters star and phone-sized labels */
+.coverage-svg .map-city-label{font-size:13px;font-weight:600;fill:#124d57;paint-order:stroke;stroke:#ffffffd9;stroke-width:3px;stroke-linejoin:round;pointer-events:none}
+.coverage-svg .map-hq-label{font-size:15px;font-weight:800;fill:#124d57;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+.coverage-svg .map-hq{pointer-events:none}
+.coverage-svg .map-hq-star{fill:#f2b233;stroke:#124d57;stroke-width:2;stroke-linejoin:round}
+.coverage-svg .map-labels-mob{display:none}
+#rx-ideas .lg-star{width:17px;height:17px;margin-right:6px;vertical-align:-3px}
+@media(max-width:700px){
+.coverage-svg .map-labels-desk{display:none}
+.coverage-svg .map-labels-mob{display:inline}
+.coverage-svg .map-labels-mob .map-city-label{font-size:30px;font-weight:700;stroke-width:7px}
+.coverage-svg .map-labels-mob .map-hq-label{font-size:32px;stroke-width:8px}
+.coverage-svg .map-city circle{r:7px}
+.coverage-svg .map-hq-star{transform:scale(2.1)}
+.coverage-svg .map-county-label{font-size:24px}
+.coverage-svg .map-county-label.cl-macomb{transform:translateY(-30px)}
+}
