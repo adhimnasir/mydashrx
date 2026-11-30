@@ -565,3 +565,17 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .coverage-svg .map-county-label{font-size:24px}
 .coverage-svg .map-county-label.cl-macomb{transform:translateY(-30px)}
 }
+/* 2026-11 coverage map on phones: zoom to the three counties, fewer and smaller labels */
+#rx-ideas .map-frame{border-radius:18px;overflow:hidden}
+@media(max-width:700px){
+#rx-ideas .map-frame{border-radius:16px}
+#rx-ideas .map-frame .coverage-svg{width:150%;max-width:none;margin-left:-26.67%;border-radius:0}
+.coverage-svg .map-labels-mob .map-city-label{font-size:20px;font-weight:700;stroke-width:4px}
+.coverage-svg .map-labels-mob .map-hq-label{font-size:22px;stroke-width:6px}
+.coverage-svg .map-city circle{r:5px}
+.coverage-svg .map-city circle.c-minor{display:none}
+.coverage-svg .map-hq-star{transform:scale(1.4)}
+.coverage-svg .map-county-label{font-size:19px;letter-spacing:2.5px}
+.coverage-svg .map-county-label.cl-macomb{transform:none}
+.coverage-svg .map-water-label,.coverage-svg .map-land-label{display:none}
+}
