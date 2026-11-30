@@ -414,26 +414,16 @@ textarea{ min-height:120px; resize:vertical; }
 @media(max-width:700px){#rx-full .footer-areas span{flex-basis:100%}}
 #rx-full .full-footer-links a{display:inline-flex;align-items:center}
 @media(max-width:700px){#rx-full .full-footer-links{row-gap:2px}}
-/* 2026-11 wide screens: fluid layout. Every section spans the window with the same
-   28px side margins, and from 1600px up the whole page scales up in small steps. */
+/* 2026-11 wide screens: like Uber, DoorDash and UPS, page content stops growing at a
+   1,440px container (1,384px of content) and stays centered. Header, top strip and
+   footer bars still span the full width, with their contents lined up to the content.
+   Text never scales up. */
 @media (min-width:1260px){
-#rx-full .hero,#rx-full .section,#rx-full .pagehead,#rx-full .home-about{max-width:none;padding-left:28px;padding-right:28px}
-#rx-full .pharmacy-trust,#rx-full .cta-band,#rx-full .journey{margin-left:28px;margin-right:28px}
-#rx-full .full-nav,#rx-full .full-portal-row,#rx-full .full-footer,#rx-full #rx-ideas .content{padding-left:28px;padding-right:28px}
+#rx-full .hero,#rx-full .section,#rx-full .pagehead,#rx-full .home-about{max-width:1440px;margin-left:auto;margin-right:auto;padding-left:28px;padding-right:28px}
+#rx-full .pharmacy-trust,#rx-full .cta-band{margin-left:max(28px,calc((100% - 1384px) / 2));margin-right:max(28px,calc((100% - 1384px) / 2))}
+#rx-full .full-nav,#rx-full .full-portal-row,#rx-full .full-footer{padding-left:max(28px,calc((100% - 1384px) / 2));padding-right:max(28px,calc((100% - 1384px) / 2))}
+#rx-full #rx-ideas .content{max-width:1440px;margin-left:auto;margin-right:auto;padding-left:28px;padding-right:28px}
 }
-@media (min-width:1600px){#rx-full{zoom:1.05}}
-@media (min-width:1800px){#rx-full{zoom:1.12}}
-@media (min-width:2000px){#rx-full{zoom:1.19}}
-@media (min-width:2200px){#rx-full{zoom:1.26}}
-@media (min-width:2400px){#rx-full{zoom:1.33}}
-@media (min-width:2600px){#rx-full{zoom:1.4}}
-@media (min-width:2800px){#rx-full{zoom:1.47}}
-@media (min-width:3000px){#rx-full{zoom:1.54}}
-@media (min-width:3200px){#rx-full{zoom:1.61}}
-@media (min-width:3440px){#rx-full{zoom:1.69}}
-@media (min-width:3840px){#rx-full{zoom:1.83}}
-@media (min-width:4400px){#rx-full{zoom:2}}
-@media (min-width:5120px){#rx-full{zoom:2.28}}
 /* Services menu with service areas */
 #rx-full .nav-group{position:relative;display:inline-flex}
 #rx-full .nav-sub-label{font-size:11px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:#5f8389;padding:10px 12px 4px}
