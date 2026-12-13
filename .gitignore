@@ -1,0 +1,7 @@
+node_modules/
+video/frames/
+video/video.html
+video/*.mp4
+video/*.webm
+video/still-*.jpg
+map-preview.*

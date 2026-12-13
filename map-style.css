@@ -1,0 +1,8 @@
+body{margin:0;background:#f8fcfc;font-family:ui-sans-serif,system-ui,sans-serif}
+.coverage-svg{width:900px;display:block}
+.map-bg{fill:#eef3f1}.map-land{fill:#eef3f1;stroke:#c9d9d6;stroke-width:1}
+.map-county path{fill:#9fd3c7;stroke:#fff;stroke-width:2.5}.map-county:hover path{fill:#5fb8b5}
+.map-county-label{font-size:15px;font-weight:800;letter-spacing:2px;fill:#124d57;opacity:.8;pointer-events:none}
+.map-city circle{fill:#124d57}.map-city text{font-size:13px;font-weight:600;fill:#124d57;paint-order:stroke;stroke:#ffffffcc;stroke-width:3px}
+.map-hq circle{fill:#124d5733}.map-hq .map-hq-dot{fill:#124d57}.map-hq text{font-size:14px;font-weight:800;fill:#124d57;paint-order:stroke;stroke:#fff;stroke-width:4px}
+.map-water-label{font-size:13px;font-style:italic;fill:#4f8fa0}.map-land-label{font-size:11px;letter-spacing:1.5px;fill:#8aa3a6}
